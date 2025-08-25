@@ -1,0 +1,13 @@
+{
+  "name": "bibloteka-sqlite",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "echo \"No build step\"",
+    "postinstall": "npm --prefix server install --omit=dev",
+    "start": "node server/server.js"
+  }
+}
